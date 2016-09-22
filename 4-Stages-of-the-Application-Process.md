@@ -10,7 +10,5 @@ Selected candidates are invited to in-person interviews made up of staff members
 ###Stage 4: Programming Evaluation during Training Bootcamp
 Successful applicants participate in a two-week, full-time Bootcamp at an Andela campus led by senior developers. You’ll be expected to learn independently as well as work on a team to deliver a final project. We’re looking for programming aptitude (which is both a combination of your work product and your learning ability), work ethic, passion, and teamwork. 
 
-###Stage 5: Acceptance into Andela
-The highest performing candidates will be accepted into our four-year Technical Leadership Program. 
-
-To qualify for this, candidates must demonstrate soft skills (strong communication skills--because trust and rapport are essential), technical expertise (Stack-specific knowledge and a creative approach to problem solving), adaptability (experience with a variety of tools and technologies to tackle the unknown), and hands-on experience (Building real products – because true problem solvers learn by doing.)
+###Acceptance into Andela
+The highest performing candidates will be accepted into our four-year Technical Leadership Program. To qualify, candidates must demonstrate soft skills (strong communication skills--because trust and rapport are essential), technical expertise (Stack-specific knowledge and a creative approach to problem solving), adaptability (experience with a variety of tools and technologies to tackle the unknown), and hands-on experience (Building real products – because true problem solvers learn by doing.)
