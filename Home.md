@@ -14,9 +14,9 @@ We have outlined a number of attributes which we feel are desirable and should d
 * What are the Responsibilities of an Andelan?
 
 ###The Application Process.
-Andela's application process spans 4 stages and takes approximately 6 months. 
+Andela's application process spans 4 stages. The entire journey takes approximately 6 months. Throughout this time, Andela will be collecting data from its candidates to drive evidence-based, well-informed decisions. At Andela, data is considered to be the fuel that drives changes and iterations at all levels, and especially in the learning process. Collecting data is vital and, when used properly, can help us constantly improve the program. 
 * What are the 4 stages?
-* What are we looking for in each stage and how do we find it?
+* What are we looking for in each stage, how do we find it, and how do we track it?
 
 ###FAQ
 For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
