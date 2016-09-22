@@ -1,5 +1,3 @@
-#What Are Our Values?
-
 ##Excellence
 * You appreciate things being done the right way and possess very high personal standard for the quality of work you deliver.
 * You are persistent in pursuing nothing but the best outcome at all times.
