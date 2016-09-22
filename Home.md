@@ -6,12 +6,15 @@ With tens of thousands of applicants and an acceptance rate of 0.7%, Andela is b
 ##So, what does it take to be an Andelan?
 In short, this document is going to cover the ins and outs of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and keep a deeper understanding into how we select top talent. Additionally, we want to make this process transparent so that we can feedback from people like you! What excites you about this process? What do you like or dislike? Any feedback is good feedback. We are on a quest to learn and would love to take you with us.
 
-##Andela's Core Values: Commitment & EPIC
+###Andela's Core Values: Commitment & EPIC
 We anchor our recruitment process around our core values: Excellence, Passion, Integrity, Collaboration, and, of course, Commitment. 
 * What are our values?
-* How do we assess for them?
 
-###The recruitment process spans 4 different stages.
+###The Responsibilities of an Andelan
+
+
+##The Application Process.
+Andela's application process spans 4 stages and takes approximately 6 months. 
 * What are the 4 stages?
 * What are we looking for in each stage and how do we find it?
 
