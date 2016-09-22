@@ -14,6 +14,3 @@ Successful applicants participate in a two-week, full-time bootcamp at an Andela
 The highest performing candidates will be accpeted into our four-year Technical Leadership Program. 
 
 To qualify for this, candidates must demonstrate soft skills (strong communication skills--because trust and rapport are essential), technical expertise (Stack-specific knowledge and a creative approach to problem solving), adapbtability (experience with a variety of tools and technologies to tackle the unknown), and hands-on experience (Building real products – because true problem solvers learn by doing.)
-
-###FAQ
-For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
