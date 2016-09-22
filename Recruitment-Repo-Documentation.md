@@ -1,4 +1,4 @@
-Welcome to the Andela's Recruitment wiki!
+#Welcome to the Andela's Recruitment wiki!
 
 #30,000+ applicants. 6-month vetting process. 0.7% acceptance rate.
 ##The goal of this document is to provide transparency into Andela's recruitment process and what it takes to be an Andelan.
