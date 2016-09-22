@@ -1,19 +1,19 @@
 #30,000+ applicants. 6-month vetting process. 0.7% acceptance rate.
-##The goal of this document is to provide transparency into Andela's recruitment process and what it takes to be an Andelan.
-
-With tens of thousands of applicants and an acceptance rate of 0.7%, Andela is by far the most selective technical program on the African continent. (For context, Harvard's acceptance rate is 6.2%). 
-
-##So, what does it take to be an Andelan?
+**With tens of thousands of applicants and an acceptance rate of 0.7%, Andela is by far the most selective technical program on the African continent. (For context, Harvard's acceptance rate is 6.2%).**
+##The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
+Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. In order to fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.
 In short, this document is going to cover the ins and outs of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and keep a deeper understanding into how we select top talent. Additionally, we want to make this process transparent so that we can feedback from people like you! What excites you about this process? What do you like or dislike? Any feedback is good feedback. We are on a quest to learn and would love to take you with us.
 
-###Andela's Core Values: Commitment & EPIC
-We anchor our recruitment process around our core values: Excellence, Passion, Integrity, Collaboration, and, of course, Commitment. 
-* What are our values?
+##So, what does it take to be an Andelan?
 
-###The Responsibilities of an Andelan
+###Expectations for Prospective Andela Fellows.
+Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards all the way.
 
+We have outlined a number of attributes which we feel are desirable and should drive learning and evaluation of anyone embarking on this journey. These attributes are embedded in the values and responsibilities of an Andelan. 
+* What are our Values?
+* What are the Responsibilities of an Andelan?
 
-##The Application Process.
+###The Application Process.
 Andela's application process spans 4 stages and takes approximately 6 months. 
 * What are the 4 stages?
 * What are we looking for in each stage and how do we find it?
