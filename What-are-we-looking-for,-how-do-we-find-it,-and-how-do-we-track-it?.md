@@ -8,7 +8,7 @@ During **Bootcamp**, one of our primary goals is to select candidates who displa
 ###Soft Skills
 During the **interview stage**, we focus on our ability to gauge soft skills. Specifically, we look for strong communication skills--because trust and rapport are essential. 
 
-###Programming Aptitude:
+###Programming Aptitude
 Using data collected from the **home study**, **in-person interviews,** and **bootcamp**, we look to quantify your: 
 * *Technical expertise.* That is, the stack-specific knowledge and a creative approach to problem solving. 
 * *Adapabtability.* Experience with a variety of tools and technologies to tackle the unknown.
