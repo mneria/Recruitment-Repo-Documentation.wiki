@@ -12,8 +12,8 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards.
 
 We believe that real-world experience is invaluable and that professional skills are as critical as technical skills. Below, we have outlined a number of attributes which we feel are desirable and should drive learning and evaluation of anyone embarking on this journey. These attributes are embedded in the values and responsibilities of an Andelan. 
-* [[What are our Values?]]
-* What are the Responsibilities of an Andelan?
+* [[Andela's Values]]
+* [[The Responsibilities of an Andelan]]
 
 ###The Application Process.
 Andela's application process spans 4 stages. The entire journey takes approximately 6 months. Throughout this time, Andela will be collecting data from its candidates to drive evidence-based, well-informed decisions. At Andela, data is considered to be the fuel that drives changes and iterations at all levels, and especially in the learning process. Collecting data is vital and, when used properly, helps us constantly improve the program. 
