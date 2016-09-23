@@ -1,10 +1,10 @@
 ###Program Benefits:
 * Competitive monthly salary
-* High speed fibre internet
+* High-speed fibre internet
 * Financing plans for accommodations and a Macbook Pro
 * Breakfast and lunch Monday through Friday
 * Healthcare coverage
-* Savings account (,000 USD upon completion of Fellowship)
+* Savings account ($5,000 USD upon completion of Fellowship)
 * A community of excellence
 * A chance to change the world
 
