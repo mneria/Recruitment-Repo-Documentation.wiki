@@ -2,7 +2,9 @@
 First, you’ll complete a **two-part free application** so we can learn more about you. First, you will fill out a short application that requires an input of your biographical data and short answers about what our values (EPIC & Commitment) mean to you. Second, you will take a psychometric assessment that aims to summarize what you're like: your tendencies, likes/dislikes, and mental abilities. These results will be made available to you, and we hope you find them as interesting as we do. 
 
 ###Stage 2: Passion Check & Self-Learning Ability
-Qualified applicants are assigned a **self-study programming curriculum** to measure drive and discipline. This takes the form of an introduction to software development self-study course focused on Python. You will also be invited to a Slack community called ‘Open Andela’ to help guide and encourage you throughout the process. We encourage you fully embrace this learning opportunity by taking advantage of your resources and asking questions to make sense of things. We're here to help and happy to do so.  
+Qualified applicants are assigned a **self-study programming curriculum** to measure drive and discipline. This takes the form of an [introduction to software development self-study course](http://products.andela.com/homestudy/) focused on Python. You will also be invited to a Slack community called ‘Open Andela’ to help guide and encourage you throughout the process. We encourage you fully embrace this learning opportunity by taking advantage of your resources and asking questions to make sense of things. We're here to help and happy to do so.  
+
+You can find the downloadable version of this course [here](https://www.dropbox.com/sh/aqfxflt9l0fe3zo/AACNjBdjRWa2xuAQmNjIn06ca?dl=0).
 
 ###Stage 3: Personality Match via Face-to-Face Interviews
 Selected candidates are invited to **in-person interviews** made up of staff members and fellows at an Andela campus. At this stage, we focus on our ability to gauge soft skills and personality fit.
