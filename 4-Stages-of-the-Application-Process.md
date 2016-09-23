@@ -14,3 +14,10 @@ Successful applicants participate in a **two-week, full-time Bootcamp** at an An
 
 ###Acceptance into Andela
 The highest performing candidates will be accepted into our **four-year Technical Leadership Program.** To qualify, candidates must demonstrate soft skills (strong communication skills--because trust and rapport are essential), technical expertise (Stack-specific knowledge and a creative approach to problem solving), adaptability (experience with a variety of tools and technologies to tackle the unknown), and hands-on experience (Building real products – because true problem solvers learn by doing). Through mentorship, collaboration, and self-learning, you will become a **full-stack** technology expert. 
+
+Our technical curricula spans the five most in-demand programming languages:
+* Ruby / Ruby on Rails
+* Python / Django
+* PHP / Laravel
+* MEAN Stack
+* Mobile Development (Android and iOS)
