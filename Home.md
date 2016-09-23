@@ -20,7 +20,9 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 * What are we looking for in each stage, how do we find it, and how do we track it?
 
 ###FAQ
-For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
+* Eligibility Requirements
+* Benefits
+* Application Questions: For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
 
 #Learn Together. Build Something New. Change The World.
 Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future is continuing to be written in Lagos, Nairobi, and cities across Africa. 
