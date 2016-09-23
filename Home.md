@@ -1,8 +1,8 @@
 #Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
-Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela. 
+Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela.  
 
 ##The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
-Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. In order to fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.
+We’ve built our program on the belief that brilliance is evenly distributed, but opportunity is not. Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. In order to fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.
 In short, this document is going to cover the ins and outs of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and keep a deeper understanding into how we select top talent. Additionally, we want to make this process transparent so that we can feedback from people like you! What excites you about this process? What do you like or dislike? Any feedback is good feedback. We are on a quest to learn and would love to take you with us.
 
 ##So, what does it take to be an Andelan?
@@ -10,7 +10,7 @@ In short, this document is going to cover the ins and outs of Andela's Recruitme
 ###Expectations for Prospective Andela Fellows.
 Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards all the way.
 
-We have outlined a number of attributes which we feel are desirable and should drive learning and evaluation of anyone embarking on this journey. These attributes are embedded in the values and responsibilities of an Andelan. 
+We believe that real-world experience is invaluable and that professional skills are as critical as technical skills. Below, we have outlined a number of attributes which we feel are desirable and should drive learning and evaluation of anyone embarking on this journey. These attributes are embedded in the values and responsibilities of an Andelan. 
 * What are our Values?
 * What are the Responsibilities of an Andelan?
 
