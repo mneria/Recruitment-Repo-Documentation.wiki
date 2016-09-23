@@ -22,6 +22,6 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 ###FAQ
 For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
 
-#Build Something New. Learn Together. Change The World.
+#Learn Together. Build Something New. Change The World.
 
 
