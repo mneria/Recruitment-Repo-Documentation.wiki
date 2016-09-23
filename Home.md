@@ -25,5 +25,5 @@ For inquiries, please read the [application FAQs](https://docs.google.com/docume
 #Learn Together. Build Something New. Change The World.
 Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future is continuing to be written in Lagos, Nairobi, and cities across Africa. 
 
-[Apply to Nigeria](https://nigeria.andela.com). [Apply to Kenya](https://kenya.andela.com). 
+###Apply now to [Andela Nigeria](https://nigeria.andela.com) or [Andela Kenya](https://kenya.andela.com).
 
