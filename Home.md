@@ -1,5 +1,6 @@
-#30,000+ applicants. 6-month vetting process. 0.7% acceptance rate.
-**With tens of thousands of applicants and an acceptance rate of 0.7%, Andela is by far the most selective technical program on the African continent. (For context, Harvard's acceptance rate is 6.2%).**
+#Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
+Whether you're new to code, looking to take it to the next level, or excited about learning something new, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela.
+
 ##The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
 Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. In order to fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.
 In short, this document is going to cover the ins and outs of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and keep a deeper understanding into how we select top talent. Additionally, we want to make this process transparent so that we can feedback from people like you! What excites you about this process? What do you like or dislike? Any feedback is good feedback. We are on a quest to learn and would love to take you with us.
@@ -20,5 +21,7 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 
 ###FAQ
 For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
+
+#Build Something New. Learn Together. Change The World.
 
 
