@@ -1,5 +1,5 @@
 #Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
-Whether you're new to code, looking to take it to the next level, or excited about learning something new, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela.
+Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela. 
 
 ##The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
 Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. In order to fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.
@@ -23,5 +23,7 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 For inquiries, please read the [application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8) and [Home Study FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8). If you still have unanswered questions, please send an email to apply@andela.com.
 
 #Learn Together. Build Something New. Change The World.
+Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future is continuing to be written in Lagos, Nairobi, and cities across Africa. 
 
+[Apply to Nigeria](https://nigeria.andela.com). [Apply to Kenya](https://kenya.andela.com). 
 
