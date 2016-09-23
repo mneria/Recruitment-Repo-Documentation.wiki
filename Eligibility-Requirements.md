@@ -1,0 +1,4 @@
+* **You must be 18 or older.**  
+* **Andela does not have any degree or diploma requirements.** *Nigeria only:* However, if you have completed university or have a Higher National Diploma from a Polytechnic, and have not been formally exempted, you must complete your one-year National Youth Service Corps (NYSC) before applying to Andela.  
+* **Andela is a full-time, four-year commitment**, so if you have any major commitment such as school or work, we recommend applying when you have graduated, stopped school or ended other commitments.  
+* **You must embody Andela’s values**: Excellence, Passion, Integrity and Collaboration.  
