@@ -9,7 +9,7 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 ##So, what does it take to be an Andelan?
 
 ###The Andela Experience.
-A world-class learning environment, simulations, client work, occassional international travel, leveling up to Mid-level developer / Technical Team Lead, struggling with check points, contributing to the community etc
+The Andela Fellowship is designed to support learning and development of brilliant young minds interested in a long-term career in the technology industry and using technology to impact their communities. It is a world-class learning enviroment, filled with simulations, client-work, and community contribution. Additionally, there is occasional international travel - to visit other Andela locations and collaborate with teammates abroad, to meet clients and onboard to their specific culture, to help build something new at a hackathon, among other opportunities. Throughout this experience, you will be pushed and push yourself to level up to become a Mid-level developer/Technical team lead, struggle with check points, and contribute to self- and team-assessments. 
 
 ###Expectations for prospective Andela Fellows.
 Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards.
