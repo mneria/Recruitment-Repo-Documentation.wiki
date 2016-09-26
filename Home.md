@@ -20,7 +20,7 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 * [[What are the 4 stages of the Application Process?]]
 * [[What are we looking for in each stage, how do we find it, and how do we track it?]]
 
-###FAQ
+###FAQs
 * [[Eligibility Requirements]]
 * [[Benefits]]
 * [Application FAQs](https://docs.google.com/document/d/1wneGIjj_MGfIzAA7AE8aF5LihHyvGl6Zo2SdibpCLJo/edit#heading=h.u4qi0aq3nrk8)
@@ -29,7 +29,7 @@ Andela's application process spans 4 stages. The entire journey takes approximat
 If you still have unanswered questions, please send an email to apply@andela.com.
 
 #Learn Together. Build Something New. Change The World.
-Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future is continuing to be written in Lagos, Nairobi, and cities across Africa. 
+Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future continues to be written in Lagos, Nairobi, and cities across Africa. 
 
 ###Apply now to [Andela Nigeria](https://nigeria.andela.com) or [Andela Kenya](https://kenya.andela.com)
 
