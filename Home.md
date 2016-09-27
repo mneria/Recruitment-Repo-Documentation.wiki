@@ -22,7 +22,7 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 
 ###Next Steps
 
-* Consider joining our [[Open Source Community|https://github.com/LetsOpen/guidelines/wiki]]
+* Consider joining the [[Andela Way of Open Source|https://github.com/LetsOpen/guidelines/wiki]]
 * Learn more about our [curriculum](https://curriculum.andela.com)
 
 
