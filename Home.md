@@ -10,7 +10,7 @@ Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issu
 
 Learn more about [[The Andela Experience]].
 
-##So, what does it take to be an Andelan?
+###So, what does it take to be an Andelan?
 
 * [[Expectations for prospective Andela Fellows.]]
 
@@ -19,7 +19,6 @@ Learn more about [[The Andela Experience]].
 * [[The Application Process.]]
 
 * [[The Evolution of our Recruitment Process.]]
-* [[What have we done to refine our assessment criteria?]]
 
 ###FAQs
 * [[Eligibility Requirements]]
