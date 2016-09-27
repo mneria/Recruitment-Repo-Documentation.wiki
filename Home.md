@@ -6,9 +6,13 @@ We’ve built our program on the belief that **brilliance is evenly distributed,
 
 This wiki is designed to cover the in's and out's of Andela's Recruitment, with a focus on how we **find, filter, and align top talent to our Technical Leadership Program**. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and get a deeper understanding into how we select top talent. 
 
-Additionally, we want to make this process transparent so that we can get feedback from people like you! What excites or confuses you about this process? What do you like or dislike? 
 
-**Questions or Comments?** Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] to provide feedback. *We are on a quest to learn and improve, and would love to take you with us.*
+###Questions or Comments? 
+Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] to provide feedback. 
+
+One of the sub-goals of making our recruitment process transparent is to get feedback from people like you! This allows us to learn, iterate, and scale more quickly. What excites or confuses you about this process? What do you like or dislike? 
+
+*We are on a quest to learn and improve, and would love to take you with us.*
 
 ###Learn more about [[The Andela Experience]].
 
