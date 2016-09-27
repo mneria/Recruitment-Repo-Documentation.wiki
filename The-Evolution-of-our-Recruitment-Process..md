@@ -1,3 +1,5 @@
+###What have we done to refine our assessment criteria?
+ 
 Ultimately, we want to ensure that **each new team member smoothly and effectively integrates into our existing team and with our organizational culture**. Before the hiring process even begins, our team works to constantly refine and build our understanding of what it means to be a Fellow and what we can expect to be able to measure with a reasonable degree of confidence prior to the Fellowship. 
 
 Some of the ways that we have defined and refined what we're looking for have been:
