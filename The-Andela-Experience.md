@@ -1,6 +1,6 @@
 The Andela Fellowship is designed to **support learning and development** of brilliant young minds interested in a long-term career in the technology industry and using technology to impact their communities. 
 
-It is a **world-class learning environment**, filled with simulations, client-work, and community contribution. 
+It is a **world-class learning environment** aimed at untapping people's potential through simulations, client-work, and community contribution. 
 
 Additionally, there is **occasional international travel** - to visit other Andela locations and collaborate with teammates abroad, to meet clients and onboard to their specific culture, to help build something new at a hackathon, among other opportunities. 
 
