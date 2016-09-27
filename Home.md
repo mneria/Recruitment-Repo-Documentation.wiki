@@ -6,12 +6,11 @@ We’ve built our program on the belief that **brilliance is evenly distributed,
 
 This wiki is designed to cover the in's and out's of Andela's Recruitment, with a focus on how we **find, filter, and align top talent to our Technical Leadership Program**. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and get a deeper understanding into how we select top talent. Additionally, we want to make this process transparent so that we can get feedback from people like you! What excites you about this process? What do you like or dislike? Any feedback is good feedback. **We are on a quest to learn and improve, and would love to take you with us.**
 
-Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] with any questions or comments.
+Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] with any questions or comments.x
+
+Learn more about [[The Andela Experience]].
 
 ##So, what does it take to be an Andelan?
-
-###The Andela Experience.
-The [[Andela Experience]] is built on a model of learning and development. 
 
 ###Expectations for prospective Andela Fellows.
 Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards.
