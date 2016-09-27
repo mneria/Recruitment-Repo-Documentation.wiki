@@ -1,5 +1,5 @@
 #Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
-Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining [Andela](https://andela.com).  
+Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining ###[Andela](https://andela.com).  
 
 ###The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
 We’ve built our program on the belief that **brilliance is evenly distributed, but opportunity is not**. Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. To fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.  
