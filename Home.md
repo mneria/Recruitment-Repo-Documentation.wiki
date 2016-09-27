@@ -1,5 +1,5 @@
-#Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
-Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining **[Andela](https://andela.com)**. 
+#Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join [Andela](https://andela.com).**
+Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining Andela. 
 ***
  
 
