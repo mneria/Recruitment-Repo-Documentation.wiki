@@ -1,4 +1,4 @@
-##As an Andela Fellow, you must possess the following attributes:
+*As an Andela Fellow, you must possess the following attributes:*
 
 ###Excellence
 * You appreciate things being done the right way and possess very high personal standard for the quality of work you deliver.
