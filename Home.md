@@ -1,18 +1,11 @@
 #Join the movement of **100,000 aspiring world-class technology leaders**. **Empower yourself** and those around you to change the world. **Join Andela.**
-Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining **[Andela](https://andela.com)**.  
+Dream of using technology to change the world? Whether you're new to code, a full-stack ninja, or looking to learn something meaningful, if you embody *excellence, passion, integrity, and collaboration* consider joining **[Andela](https://andela.com)**. 
+***
+ 
 
-###The goal of this document is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.
-We’ve built our program on the belief that **brilliance is evenly distributed, but opportunity is not**. Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. To fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.  
+We’ve built our program on the belief that *brilliance is evenly distributed, but opportunity is not*. Andela finds the most talented technical minds in Africa and creates opportunities for them to build world-class software for clients on every continent. To fulfill this mission, Andela needs a world-class sourcing and selection process for finding those minds and getting them into its Fellowship.  
 
-This wiki is designed to cover the in's and out's of Andela's Recruitment, with a focus on how we **find, filter, and align top talent to our Technical Leadership Program**. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and get a deeper understanding into how we select top talent. 
-
-
-###Questions or Comments? 
-Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] to provide feedback. 
-
-One of the sub-goals of making our recruitment process transparent is to get feedback from people like you! This allows us to learn, iterate, and scale more quickly. What excites or confuses you about this process? What do you like or dislike? 
-
-*We are on a quest to learn and improve, and would love to take you with us.*
+**The goal of this Wiki is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.** Hence, the wiki is designed to cover the in's and out's of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and get a deeper understanding into how we select top talent. 
 
 ###Learn more about [[The Andela Experience]].
 
@@ -39,8 +32,18 @@ One of the sub-goals of making our recruitment process transparent is to get fee
 
 If you still have unanswered questions, please send an email to apply@andela.com.
 
+###Questions or Comments? 
+Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issues/new]] to provide feedback. 
+
+One of the sub-goals of making our recruitment process transparent is to get feedback from people like you! This allows us to learn, iterate, and scale more quickly. What excites or confuses you about this process? What do you like or dislike? 
+
+*We are on a quest to learn and improve, and would love to take you with us.*
+
 #Learn Together. Build Something New. Change The World.
+***
 Join the Andela movement and help ensure that while the digital revolution may have begun in Silicon Valley, it's future continues to be written in Lagos, Nairobi, and cities across Africa. 
+***
+
 
 ###Apply now to [Andela Nigeria](https://nigeria.andela.com) or [Andela Kenya](https://kenya.andela.com)
 
