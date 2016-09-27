@@ -10,7 +10,8 @@ Open a [[new issue|https://github.com/mneria/Recruitment-Repo-Documentation/issu
 
 ##So, what does it take to be an Andelan?
 
-###[[The Andela Experience.]]
+###The Andela Experience.
+The [[Andela Experience]] is built on a model of learning and development. 
 
 ###Expectations for prospective Andela Fellows.
 Andela strives to set clear expectations about what attributes we believe are necessary to succeed throughout the journey of becoming a world-class technology leader. By defining the attributes that we believe are critical for Andela Fellows and by messaging consistently to prospective and current Andela Fellows we aim to share a clear sense of our community and our values. Creating clarity about the responsibilities and expectations we hold for aspiring and current Andelans helps us to give and receive measurable feedback to continuously reinforce our standards.
