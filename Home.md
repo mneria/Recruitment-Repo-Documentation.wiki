@@ -8,7 +8,7 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 
 **We are on a quest to learn and improve, and would love to take you with us.**
 
-###Interested? Learn more about [[The Andela Experience]].
+###Learn more about [[The Andela Experience]].
 
 ###So, what does it take to be an Andelan?
 
@@ -19,6 +19,12 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 * [[The Application Process.]]
 
 * [[The Evolution of our Recruitment Process.]]
+
+###Next Steps
+
+* Consider joining our [[Open Source Community|https://github.com/LetsOpen/guidelines/wiki]]
+* Learn more about our [curriculum](https://curriculum.andela.com)
+
 
 ###FAQs
 * [[Eligibility Requirements]]
