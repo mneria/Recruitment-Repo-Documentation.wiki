@@ -1,1 +1,3 @@
-.
+Andela's application process spans 4 stages. The entire journey takes approximately 6 months. Throughout this time, Andela will be collecting data from its candidates to drive evidence-based, well-informed decisions. At Andela, data is considered to be the fuel that drives changes and iterations at all levels, and especially in the learning process. Collecting data is vital and, when used properly, helps us constantly improve the program. 
+* [[What are the 4 stages of the Application Process?]]
+* [[What are we looking for in each stage, how do we find it, and how do we track it?]]
