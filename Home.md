@@ -12,13 +12,13 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 
 ###So, what does it take to be an Andelan?
 
-* [[Expectations for prospective Andela Fellows.]]
+* [[**Expectations for prospective Andela Fellows**]]. Here you will briefly learn about the values and responsibilities of an Andelan.
 
-* [[Who should consider applying to Andela?]]
+* [[**Who should consider applying to Andela?**]]. Click to find out about the types of people that may be right for Andela, and Andela may be right for.
 
-* [[The Application Process.]]
+* [[**The Application Process**]]. What are the various phases, what should you expect, and how can you prepare?
 
-* [[The Evolution of our Recruitment Process.]]
+* [[**The Evolution of our Recruitment Process**]]. What have *we* done to ensure we continue to learn and improve?
 
 ###Next Steps
 
