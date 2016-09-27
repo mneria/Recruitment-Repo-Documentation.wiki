@@ -21,8 +21,8 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 * **[[The Evolution of our Recruitment Process]]**. What have *we* done to ensure we continue to learn and improve?
 
 ###Next Steps
-* Consider joining the [[Andela Way of Open Source|https://github.com/LetsOpen/guidelines/wiki]]. This guide exists to help any motivated individual build valuable open source projects using the knowledge and experience that Andela has to offer.
-* Learn more about our [curriculum](https://curriculum.andela.com). 
+* Consider joining the **[[Andela Way of Open Source|https://github.com/LetsOpen/guidelines/wiki]]**. This guide exists to help any motivated individual build valuable open source projects using the knowledge and experience that Andela has to offer.
+* Learn more about our **[curriculum](https://curriculum.andela.com)**. 
 
 
 ###FAQs
