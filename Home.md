@@ -12,16 +12,15 @@ This wiki is designed to cover the in's and out's of Andela's Recruitment, with 
 
 ###So, what does it take to be an Andelan?
 
-* **[[Expectations for prospective Andela Fellows]]**. Here you will briefly learn about the values and responsibilities of an Andelan.
+* **[[Expectations for prospective Andela Fellows]]**. Learn about the values and responsibilities of an Andelan.
 
-* **[[Who should consider applying to Andela?]]**. Click to find out about the types of people that may be right for Andela, and Andela may be right for.
+* **[[Who should consider applying to Andela?]]**. Find out if there may be a mutual fit between you and Andela.
 
-* **[[The Application Process]]**. What are the various phases, what should you expect, and how can you prepare?
+* **[[The Application Process]]**. What are the various phases and stages, what should you expect, and how can you prepare?
 
 * **[[The Evolution of our Recruitment Process]]**. What have *we* done to ensure we continue to learn and improve?
 
 ###Next Steps
-
 * Consider joining the [[Andela Way of Open Source|https://github.com/LetsOpen/guidelines/wiki]]
 * Learn more about our [curriculum](https://curriculum.andela.com)
 
