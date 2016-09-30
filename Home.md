@@ -8,6 +8,7 @@ We’ve built our program on the belief that *brilliance is evenly distributed, 
 **The goal of this Wiki is to provide transparency into what it takes to be an Andelan through the lens of the application and recruitment process.** Hence, the wiki is designed to cover the in's and out's of Andela's Recruitment, with a focus on how we *find, filter, and align top talent to our Technical Leadership Program*. We are compiling and releasing this guide so that applicants can learn more about Andela's culture and way of being and get a deeper understanding into how we select top talent. 
 
 ###Learn more about [[The Andela Experience]].
+Additionally, you can watch the full [video](https://www.youtube.com/watch?v=Z21TFSG3koQ) of a deep dive on Andela.
 
 ###So, what does it take to be an Andelan?
 
