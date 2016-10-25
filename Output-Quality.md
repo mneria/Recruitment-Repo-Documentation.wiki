@@ -1,0 +1,1 @@
+A measure to track whether work products or actions are able to consistently meet or exceed requirements or expectations.This is an umbrella term to assess technical and soft skills (using OKKBs). 
