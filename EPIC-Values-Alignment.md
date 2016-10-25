@@ -1,4 +1,3 @@
-#EPIC Values Alignment
 Members (past and present) of the Andela community are best placed to evaluate whether an individual is aligned with Andela’s values. 
 
 The Talent department is building and using feedback to constantly improve tools, guides, and OKBBs (learning outcomes) that describe effective demonstrations of Andela’s values in specific contexts throughout a participant's Pre-Fellowship experience.
