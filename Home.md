@@ -12,6 +12,8 @@ Additionally, you can watch the full [video](https://www.youtube.com/watch?v=Z21
 
 ###So, what does it take to be an Andelan?
 
+* **[[Andela Evaluation Lenses]]**. Andela is about far more than technical excellence. Andelans are individuals that embody the organization’s Values and learner’s that pro-actively seek and incorporate feedback.
+
 * **[[Expectations for prospective Andela Fellows]]**. Learn about the values and responsibilities of an Andelan.
 
 * **[[Who should consider applying to Andela?]]**. Find out if there may be a mutual fit between you and Andela.
