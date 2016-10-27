@@ -48,3 +48,5 @@ Join the Andela movement and help ensure that while the digital revolution may h
 
 ###Apply now to [Andela Nigeria](https://nigeria.andela.com) or [Andela Kenya](https://kenya.andela.com)
 
+
+[![Analytics](https://ga-beacon.appspot.com/UA-54977360-10/home)](https://github.com/igrigorik/ga-beacon)
